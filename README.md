@@ -1,23 +1,27 @@
 # Hi, I'm Gary Xia.
 
-I'm an AI-native builder studying economics at Zhejiang Gongshang University in Hangzhou. I usually start with a question that keeps coming up in my own life.
+I study economics at Zhejiang Gongshang University in Hangzhou. I build tools with AI for decisions my classmates and I run into.
 
-## Would you book the venue?
+**[Try my interactive portfolio](https://xjw041102-dev.github.io/)** · [LinkedIn](https://www.linkedin.com/in/jiawei-xia-498645450/)
 
-70 students say they're interested. Only 40 pay. What happens to your budget?
+## Campus Lab · English / 中文
 
-**[Try the bilingual calculator](https://xjw041102-dev.github.io/will-it-break-even/)** · [See the code](https://github.com/xjw041102-dev/will-it-break-even)
+Pick a question. Make a prediction. Change one input and see if it holds.
 
-## Three more questions I built tools for
-
-| Question | Project |
+| Experiment | First challenge |
 | --- | --- |
-| How do I track two activities without counting the same hour twice? | [Comprehensive Plan](https://github.com/xjw041102-dev/comprehensive-plan) |
-| Where did my budget go this month? | [YouShu Finance](https://github.com/xjw041102-dev/youshu-finance) |
-| Who did I promise to follow up with? | [Relationship Notebook](https://github.com/xjw041102-dev/relationship-notebook) |
+| [Book a venue](https://xjw041102-dev.github.io/lab.html#1) | 70 people say yes, 40 pay. Can you feed five volunteers? |
+| [Test a discount](https://xjw041102-dev.github.io/lab.html#2) | How many extra orders cover a ¥5 price cut? |
+| [Catch a time bug](https://xjw041102-dev.github.io/lab.html#3) | A lecture overlaps a commute. How many minutes actually passed? |
 
-## My favorite way to use AI
+[Lab source](https://github.com/xjw041102-dev/xjw041102-dev.github.io) · [Original calculator](https://xjw041102-dev.github.io/will-it-break-even/)
 
-Hand a fresh copy of my planner to Grok Bot and see what trips it up. Once it typed a deadline into a task title and spotted the same time on screen twice. I'd looked at that screen so often I'd stopped seeing it.
+## Tools I use
 
-[Find me on LinkedIn](https://www.linkedin.com/in/jiawei-xia-498645450/)
+- [Comprehensive Plan](https://github.com/xjw041102-dev/comprehensive-plan) tracks overlapping tasks without counting an hour twice.
+- [YouShu Finance](https://github.com/xjw041102-dev/youshu-finance) connects everyday transactions to a budget.
+- [Relationship Notebook](https://github.com/xjw041102-dev/relationship-notebook) reminds me who I promised to follow up with.
+
+## A second pair of eyes
+
+I asked Grok Bot to try a clean copy of my planner. It typed a deadline into a task title and spotted the same time on screen twice. I had looked at that screen so often I had stopped seeing it.
